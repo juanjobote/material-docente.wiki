@@ -17,8 +17,8 @@ Dejar una **ventana para el correo**. Siempre hay oportunidades.
 ***
 # Tipos de videos que puedo crear
 * Con imágenes hablados
-* Con las manos escribiendo
-* Con Paint - Ver Canal de [Alberto San Agustín](https://www.youtube.com/user/alsanagust)
+* Con las manos escribiendo. Canal de [Canal de Edu Jalón - Matemáticas](https://www.youtube.com/channel/UCUKpMWHdXqLmIV7-xQtXbWw)
+* Con Paint - Ver Canal de [Alberto San Agustín - Medicina](https://www.youtube.com/user/alsanagust)
 * Con una pizarra - Ver Canal de [Eduardo Sáenz - Derivando](https://www.youtube.com/channel/UCH-Z8ya93m7_RD02WsCSZYA/)
 # Aplicaciones para crear y editar videos docentes
 * PowerPoint - La última versión (Opción Presentar diaspositivas)
