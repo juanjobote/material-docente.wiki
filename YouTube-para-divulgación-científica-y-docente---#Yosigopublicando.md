@@ -22,5 +22,5 @@ Dejar una **ventana para el correo**. Siempre hay oportunidades.
 * Con una pizarra - Ver Canal de [Eduardo Sáenz - Derivando](https://www.youtube.com/channel/UCH-Z8ya93m7_RD02WsCSZYA/)
 # Aplicaciones para crear y editar videos docentes
 * PowerPoint - La última versión (Opción Presentar diaspositivas)
-* Screencast-o-matic - [Ir a la web](https://screencast-o-matic.com/) (15€/ anño) - Ios/Android/Windows
+* Screencast-o-matic - [Ir a la web](https://screencast-o-matic.com/) (15€/ año) - Ios/Android/Windows
 * Google Meeting. Os grabais a vosotros mismos
