@@ -16,7 +16,7 @@ Dejar una **ventana para el correo**. Siempre hay oportunidades.
 
 ***
 # Tipos de videos que puedo crear
-* Con imágenes hablados
+* Con imágenes habladas
 * Con las manos escribiendo. Canal de [Canal de Edu Jalón - Matemáticas](https://www.youtube.com/channel/UCUKpMWHdXqLmIV7-xQtXbWw)
 * Con Paint - Ver Canal de [Alberto San Agustín - Medicina](https://www.youtube.com/user/alsanagust)
 * Con una pizarra - Ver Canal de [Eduardo Sáenz - Derivando](https://www.youtube.com/channel/UCH-Z8ya93m7_RD02WsCSZYA/)
