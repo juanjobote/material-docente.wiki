@@ -24,3 +24,16 @@ Dejar una **ventana para el correo**. Siempre hay oportunidades.
 * PowerPoint - La última versión (Opción Presentar diaspositivas)
 * Screencast-o-matic - [Ir a la web](https://screencast-o-matic.com/) (15€/ año) - Ios/Android/Windows
 * Google Meeting. Os grabais a vosotros mismos
+
+***
+
+# Consejos para difusión
+Pensar que al final estaís creando i difundiendo una identidad digital
+* Agregar videos al blog
+* Convertir el video en podcast
+* Crear listas de reproducción con otros videos
+* Publicar en otras redes - Linkedin
+* Colaborar
+* Crear presentaciones que apunten al video
+Sobre identidad digital teneís este [capítulo de libro](http://hdl.handle.net/2445/125682)
+> 
