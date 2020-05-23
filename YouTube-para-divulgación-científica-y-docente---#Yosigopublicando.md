@@ -20,6 +20,7 @@ Dejar una **ventana para el correo**. Siempre hay oportunidades.
 * Con las manos escribiendo. Canal de [Canal de Edu Jalón - Matemáticas](https://www.youtube.com/channel/UCUKpMWHdXqLmIV7-xQtXbWw)
 * Con Paint - Ver Canal de [Alberto San Agustín - Medicina](https://www.youtube.com/user/alsanagust)
 * Con una pizarra - Ver Canal de [Eduardo Sáenz - Derivando](https://www.youtube.com/channel/UCH-Z8ya93m7_RD02WsCSZYA/)
+* Difusión científica - [Francis Villatoro](https://www.youtube.com/user/emulenews)
 # Aplicaciones para crear y editar videos docentes
 * PowerPoint - La última versión (Opción Presentar diaspositivas)
 * Screencast-o-matic - [Ir a la web](https://screencast-o-matic.com/) (15€/ año) - Ios/Android/Windows
