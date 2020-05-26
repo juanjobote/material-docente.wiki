@@ -2,4 +2,4 @@
 
 
 * [YouTube para divulgación científica y docente #Yosigopublicando](https://github.com/juanjobote/material-docente/wiki/YouTube-para-divulgaci%C3%B3n-cient%C3%ADfica-y-docente---%23Yosigopublicando)
-* Cómo hacer miniaturas para YouTube
+* [Cómo hacer miniaturas para YouTube](https://github.com/juanjobote/material-docente/wiki/Como-hacer-miniaturas-para-YouTube---Gui%C3%B3n-del-video)
