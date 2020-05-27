@@ -38,4 +38,4 @@ Pensar que al final estaís creando y difundiendo una identidad digital
 * Crear presentaciones que apunten al video
 Sobre identidad digital teneís este [capítulo de libro](http://hdl.handle.net/2445/125682)
 # Acceder a la presentación
-Ver presentación en [zenodo](10.5281/zenodo.3859384)
+Ver presentación en [zenodo](http://doi.org/10.5281/zenodo.3859384)
