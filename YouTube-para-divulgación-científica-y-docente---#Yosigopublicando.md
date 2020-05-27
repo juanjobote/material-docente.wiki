@@ -29,7 +29,7 @@ Dejar una **ventana para el correo**. Siempre hay oportunidades.
 ***
 
 # Consejos para difusión
-Pensar que al final estaís creando i difundiendo una identidad digital
+Pensar que al final estaís creando y difundiendo una identidad digital
 * Agregar videos al blog
 * Convertir el video en podcast
 * Crear listas de reproducción con otros videos
