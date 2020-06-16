@@ -90,6 +90,96 @@
 * bufa.es/instagram-obtener-id-usuario
 * Ip vinculada al dominio - spyonweb.com
 * viewsdns.info (que dominios pertencen a la misma persona
+## 5. Investigar empresas
+* libreborme.net
+* opencorporates.net
+* investigativedashboard.org
+* compass.arachnys.com
+* OSINT maltego https://www.maltego.com/products/ (v=8sTbcqdNqc)(v=k_Nbel0SEzo)
+# Textos e imágenes
+Metadatos:
+* FOCA - metashieldclean-up.elevenpaths.com
+* elevanpaths.com/labstoll/foca-2 (v= PK1ECl0gAV0)
+* verixif.com
+* metapicz.com
+* exifdata.comexif.regex.info/exif.cgi
+* imops.com
+* photome.de
+* adarsus.com/metaclean.html
+* Extensión REvEye
+* karmadecay.com
+* invid-project.eu/tools-and-services/invid-verification-plugin/
+* ELA - Error Level Analysis -fotoforensics.com
+* izitru.com
+* http://fourandsix.com/display/Search?moduleId=17217481&searchQuery=shadows&x=0&y=0
+* http://pth.izitru.com/
+* wolframalpha.com
+* wunderground.com
+* suncalc.net- calculo de hora con la mejor luz
+### videos
+* keepvid.com
+* deturl.com
+* 4kdownload.om
+* bravenewtech.org - derechos humanos
+* hunch.ly
+* guardianproject.info/apps/camerav
+* eyewitnessproject.org
+* YoutUbe dta viewer
+* anilyzer.com
+* watchframebyframe.com
+### Geolocalización
+* medium.com
+* hrw.org
+* lab.rtve.es/webdocs/guerra-mentira
+* itouchmap.com/latlong.html
+* globograma.es/fontana
+* map.naver.com (Corea del Sur)
+* onemilliontweetmap.com
+* wapd.com/demos/tweetmap
+* videos geolocalizados en Youtube - youtube.github.io/geo-search-tool/search.html
+* False, misleadinf, clickbait - https://docs.google.com/document/d/10eA5-mCZLSS4MQY5QGb5ewC3VAL6pLkT53V_81ZyitM/mobilebasic 
+* Clickbait
+* Rumor
+* Sátira
+* Notícias política
+* Sesgo extremo
+* Notícia falsa
+* Teorías de la conspiracion
+* Discurso del odio
+* Propaganda estatal
+* Requiere cautela
+* Creíble
+* Desconocido
+## Recursos
+* hoaxy.iuni.iu.edu
+* fighthoax.com
+* theguardian.com/us-news/series/burst-your-bubble (articulos conservadores de calidad)
+* graphics.wsj.com/blue-feed-red-feed/
+* botsdetwitter.wordpress.com, @botspoliticosno
+* politibot.io
+* twitteraudit.com
+* botometer.iuni.iu.edu
+* twetbeaver.com
+* barriblog.com
+* estebanmoro.org
+* graphika.com
+* socioviz.net
+* t-Hoarder github.com/congosto/t-hoarder/wiki
+* tinfoleak - vicenteaguileradiaz.com/tools/
+* github.com/digitalmethodsinitiative
+* gephi.org
+* euvsinfo.eu
+* OSINT Framework osintframework.com
+* diigo.com/profile/globograma/
+
+
+
+
+
+
+
+
+
 
 
 
