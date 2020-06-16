@@ -1,4 +1,4 @@
-# Recursos
+# Recursos de comprobación digital
 * Para sustituir un recurso desaparecido: https://alternativeto.net
 * http://www.eyewitnessmediahub.com
 * Contenidos generados por el usuario (CGU)
@@ -25,7 +25,7 @@
 * politifact.com
 * factcheck.org
 * washintongpost.com/news/fact-checker
-1.  # Privacidad y seguridad
+# Privacidad y seguridad
 * globograma.es/facebook-privacidad
 * eff.org
 * panopticlick.eff.org
@@ -43,7 +43,7 @@
 * haveibeenpwned.com
 * fake-na.me
 * temp-mail.org
-1. * 4. Escritorio para última hora
+# Escritorio para última hora
 * boards.4chan.org
 * reddit.com
 * extensiones de verificacion digital en Chrome
@@ -63,7 +63,7 @@
 * audiense.com
 * nuzzle.com (seguimiento de usuarios)
 * boletines de evrificacion digital - cheklist meddan, craig silverman, first draft news, disinformation review
-1. * # Busqueda avanzada1. 
+# Busqueda avanzada 
 * cse.google.es
 * inteltechniques.com/osint/menu.search.html
 * globograma.es/operadors-de-busqueda-para-periodistas/
@@ -90,14 +90,14 @@
 * bufa.es/instagram-obtener-id-usuario
 * Ip vinculada al dominio - spyonweb.com
 * viewsdns.info (que dominios pertencen a la misma persona
-## 5. Investigar empresas
+# Investigar empresas
 * libreborme.net
 * opencorporates.net
 * investigativedashboard.org
 * compass.arachnys.com
 * OSINT maltego https://www.maltego.com/products/ (v=8sTbcqdNqc)(v=k_Nbel0SEzo)
 # Textos e imágenes
-Metadatos:
+## Metadatos:
 * FOCA - metashieldclean-up.elevenpaths.com
 * elevanpaths.com/labstoll/foca-2 (v= PK1ECl0gAV0)
 * verixif.com
@@ -116,7 +116,7 @@ Metadatos:
 * wolframalpha.com
 * wunderground.com
 * suncalc.net- calculo de hora con la mejor luz
-### videos
+# Videos
 * keepvid.com
 * deturl.com
 * 4kdownload.om
@@ -127,7 +127,7 @@ Metadatos:
 * YoutUbe dta viewer
 * anilyzer.com
 * watchframebyframe.com
-### Geolocalización
+# Geolocalización
 * medium.com
 * hrw.org
 * lab.rtve.es/webdocs/guerra-mentira
@@ -138,6 +138,7 @@ Metadatos:
 * wapd.com/demos/tweetmap
 * videos geolocalizados en Youtube - youtube.github.io/geo-search-tool/search.html
 * False, misleadinf, clickbait - https://docs.google.com/document/d/10eA5-mCZLSS4MQY5QGb5ewC3VAL6pLkT53V_81ZyitM/mobilebasic 
+## tipos de bulos
 * Clickbait
 * Rumor
 * Sátira
@@ -150,7 +151,7 @@ Metadatos:
 * Requiere cautela
 * Creíble
 * Desconocido
-## Recursos
+# Recursos redes sociales
 * hoaxy.iuni.iu.edu
 * fighthoax.com
 * theguardian.com/us-news/series/burst-your-bubble (articulos conservadores de calidad)
