@@ -171,7 +171,7 @@
 * gephi.org
 * euvsinfo.eu
 * OSINT Framework osintframework.com
-* diigo.com/profile/globograma/
+* https://www.diigo.com/profile/globograma/
 
 
 
