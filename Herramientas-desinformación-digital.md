@@ -2,7 +2,7 @@
 * Para sustituir un recurso desaparecido: https://alternativeto.net
 * http://www.eyewitnessmediahub.com
 * Contenidos generados por el usuario (CGU)
-* Blog- "Regret the error"  - en hhtp://www.poynter.org
+* Blog- "Regret the error"  - en https://www.poynter.org/
 * Storyful - http://storyful.com - empresa de verificación
 * Bellingcat.com - colectivo de verificación digital avanzada
 * DFRLab (@dfrlab) laboratorio de análisis The Atlantic Council centrado en investigación digital forense
