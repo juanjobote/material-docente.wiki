@@ -172,7 +172,7 @@
 * euvsinfo.eu
 * OSINT Framework osintframework.com
 * https://www.diigo.com/profile/globograma/
-
+* OSINT - Obtención de información con fuentes abiertas
 
 
 
