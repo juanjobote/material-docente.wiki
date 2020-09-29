@@ -1,0 +1,1 @@
+Com digitalitzar les notes de recerca amb el mòbil : [Article de Nature](https://www.nature.com/articles/d41586-020-02728-0)
