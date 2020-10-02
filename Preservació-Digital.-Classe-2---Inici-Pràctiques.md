@@ -1,0 +1,1 @@
+[Classe de pràctiques](https://www.canva.com/design/DAEJcHjjfeA/HzLDxUrYVBLrTIS1JfzoCA/view?utm_content=DAEJcHjjfeA&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
