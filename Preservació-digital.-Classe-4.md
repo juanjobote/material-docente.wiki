@@ -1,0 +1,1 @@
+[https://www.canva.com/design/DAEKDvHEnQM/pbIKiACqMoMnIE8w9HwfqQ/view?utm_content=DAEKDvHEnQM&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink](Guió Classe 4)
