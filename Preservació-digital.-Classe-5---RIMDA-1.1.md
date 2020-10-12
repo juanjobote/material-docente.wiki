@@ -1,0 +1,1 @@
+Classe 5. [Projecte RIMDA](https://www.canva.com/design/DAEKSM4BTWg/qny44NarK5gg6hWF1NaOpA/view)
