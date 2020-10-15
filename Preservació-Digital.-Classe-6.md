@@ -1,0 +1,1 @@
+[Classe 6.  Guió](https://www.canva.com/design/DAEKs_is9RU/JLNHJbB5u9H1BBA1jc8J4g/view?utm_content=DAEKs_is9RU&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
