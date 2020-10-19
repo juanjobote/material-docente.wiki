@@ -1,0 +1,1 @@
+[Classe 7](https://www.canva.com/design/DAEK-NYW0X8/F4OGb_trneuVNHoklFwl3Q/view?utm_content=DAEK-NYW0X8&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
