@@ -68,7 +68,8 @@ Criteri B: Activitats de Difusió
 Criteri C: Activitats de Formació
 Criteri D: Creació de Materials i Recursos
 Criteri E: Premis i distincions
-En aquest document [Proposta_GRUP_INFODOC](https://ubarcelona-my.sharepoint.com/:w:/g/personal/juanjo_botev_ub_edu/ESb9-Hlz0d5JgHUu44SV4usB1wO-PLpAdDKqcJTgcDF9kQ?e=ZSp8eb)
+
+En el document que tens compartit 
 
 al final del document indica i escriu, si us plau, allò que correspongui
 
@@ -77,7 +78,7 @@ En aquest apartat Activitats dutes a terme per l’equip d’INFODOC algunes cos
 També hi ha marcades coses en groc que són les possibles línies d'actuació. Marca en un color diferent si vols afegir alguna proposta i ho comentem la setmana del 16. Compte: No ens podem apuntar a tot que donarem l'abast.
 
 Tinc més preguntes...
-Quedem x la setmana del 16.
+La setmana del 16.
 
 
 
